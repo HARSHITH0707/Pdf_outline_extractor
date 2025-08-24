@@ -1,0 +1,105 @@
+{
+  "title": "IBM",
+  "outline": [
+    {
+      "level": "H1",
+      "text": "管理コマンド解説書",
+      "page": 1
+    },
+    {
+      "level": "H1",
+      "text": "本書の対象読者",
+      "page": 2
+    },
+    {
+      "level": "H1",
+      "text": "本書の使用法",
+      "page": 2
+    },
+    {
+      "level": "H1",
+      "text": "本書の構成",
+      "page": 2
+    },
+    {
+      "level": "H1",
+      "text": "表記上の規則",
+      "page": 2
+    },
+    {
+      "level": "H3",
+      "text": "表 1. 表記上の規則",
+      "page": 2
+    },
+    {
+      "level": "H1",
+      "text": "本書の追加情報の入手先",
+      "page": 3
+    },
+    {
+      "level": "H1",
+      "text": "snaadmin の使用",
+      "page": 4
+    },
+    {
+      "level": "H1",
+      "text": "コマンド行オプション",
+      "page": 5
+    },
+    {
+      "level": "H1",
+      "text": "コマンド行ヘルプの使用",
+      "page": 6
+    },
+    {
+      "level": "H1",
+      "text": "パラメーター・タイプ",
+      "page": 7
+    },
+    {
+      "level": "H1",
+      "text": "デフォルトのパラメーター値",
+      "page": 8
+    },
+    {
+      "level": "H1",
+      "text": "ブランク・スペース",
+      "page": 8
+    },
+    {
+      "level": "H1",
+      "text": "管理コマンドのサブレコード",
+      "page": 8
+    },
+    {
+      "level": "H3",
+      "text": "1. command_name",
+      "page": 8
+    },
+    {
+      "level": "H1",
+      "text": "query_* コマンドのリスト・オプション",
+      "page": 9
+    },
+    {
+      "level": "H2",
+      "text": "1 つのリソースまたは複数のリソースに関する情報の入手",
+      "page": 9
+    },
+    {
+      "level": "H2",
+      "text": "要約情報または詳細情報の入手",
+      "page": 10
+    },
+    {
+      "level": "H1",
+      "text": "管理コマンドの例",
+      "page": 10
+    },
+    {
+      "level": "H1",
+      "text": "提供されるパラメーター",
+      "page": 12
+    }
+  ]
+}
